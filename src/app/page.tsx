@@ -77,7 +77,7 @@ export default function LandingPage() {
               title: "Local & Friendly",              description: "Oshawa's trusted liquidation destination. Owner-operated with personalized service and genuine care for our community.",              icon: Heart
             },
             {
-              title: "Ever-Changing Selection",              description: "Home goods, decor, essentials, and surprises. Every visit is a new treasure hunt—you never know what amazing finds await!"
+              title: "Ever-Changing Selection",              description: "Home goods, decor, essentials, and surprises. Every visit is a new treasure hunt—you never know what amazing finds await!",              icon: CheckCircle
             }
           ]}
           imageSrc="http://img.b2bpic.net/free-photo/elegant-women-with-shopping-bags-city_1157-26762.jpg"
@@ -103,7 +103,7 @@ export default function LandingPage() {
               title: "Community Trusted",              description: "Owner-operated business committed to serving Oshawa with integrity and excellent customer service.",              icon: Users
             },
             {
-              title: "Expert Curation",              description: "Every product is carefully selected to ensure value, quality, and variety for every budget."
+              title: "Expert Curation",              description: "Every product is carefully selected to ensure value, quality, and variety for every budget.",              icon: CheckCircle
             }
           ]}
           imageSrc="http://img.b2bpic.net/free-vector/sale-labels-with-flat-design_23-2147819411.jpg"
